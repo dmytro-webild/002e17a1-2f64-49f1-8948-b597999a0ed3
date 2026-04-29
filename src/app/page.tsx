@@ -64,7 +64,7 @@ export default function LandingPage() {
       title="Architecting the Future of Engineering"
       description="At UP Tech Engineering, we blend innovative software and robust hardware to deliver world-class solutions for complex industrial challenges."
       tag="Excellence in Innovation"
-      imageSrc="http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg?_wi=1"
     />
   </div>
 
@@ -96,7 +96,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/determined-ceo-works-office-analyzing-infographics-setting-business-goals_482257-123120.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg?_wi=2",
           imageAlt: "software dashboard analytics UI",
         },
         {
@@ -132,7 +132,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893457.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=1",
           imageAlt: "software dashboard analytics UI",
         },
       ]}
@@ -198,7 +198,7 @@ export default function LandingPage() {
           handle: "@sarahj",
           testimonial: "Exceptional precision and innovation in every project.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=2",
         },
         {
           id: "2",
