@@ -31,40 +31,23 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "About",
-          id: "#about",
-        },
-        {
-          name: "Services",
-          id: "#features",
-        },
-        {
-          name: "Testimonials",
-          id: "#testimonials",
-        },
-        {
-          name: "Contact",
-          id: "#contact",
-        },
+        { name: "About", id: "#about" },
+        { name: "Services", id: "#features" },
+        { name: "Testimonials", id: "#testimonials" },
+        { name: "Contact", id: "#contact" },
       ]}
       brandName="UP Tech"
-      button={{
-        text: "Get Started",
-        href: "#contact",
-      }}
+      button={{ text: "Get Started", href: "#contact" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
-      background={{
-        variant: "gradient-bars",
-      }}
+      background={{ variant: "gradient-bars" }}
       title="Architecting the Future of Engineering"
       description="At UP Tech Engineering, we blend innovative software and robust hardware to deliver world-class solutions for complex industrial challenges."
       tag="Excellence in Innovation"
-      imageSrc="http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg"
     />
   </div>
 
@@ -82,58 +65,25 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Data Analytics",
-          description: "Leverage actionable insights from your operations.",
-          bentoComponent: "media-stack",
-          items: [
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/man-with-augmented-reality_1134-137.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/cyber-security-expert-working-with-technology-neon-lights_23-2151645689.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/determined-ceo-works-office-analyzing-infographics-setting-business-goals_482257-123120.jpg",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-technology-background-with-flowing-particles_1048-13424.jpg?_wi=2",
-          imageAlt: "software dashboard analytics UI",
+          title: "Data Analytics",          description: "Leverage actionable insights from your operations.",          bentoComponent: "media-stack",          items: [
+            { imageSrc: "http://img.b2bpic.net/free-photo/man-with-augmented-reality_1134-137.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/cyber-security-expert-working-with-technology-neon-lights_23-2151645689.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/determined-ceo-works-office-analyzing-infographics-setting-business-goals_482257-123120.jpg" },
+          ]
         },
         {
-          title: "Precision Hardware",
-          description: "Robust, reliable, and advanced hardware components.",
-          bentoComponent: "media-stack",
-          items: [
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-measuring-tools-still-life_23-2150440961.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/3d-render-particle-design-with-motion-blur-effect_1048-12685.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/office-supplies-white_171337-13092.jpg",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/futuristic-dj-using-virtual-reality-glasses-headline-party-play-music_23-2151418306.jpg",
-          imageAlt: "software dashboard analytics UI",
+          title: "Precision Hardware",          description: "Robust, reliable, and advanced hardware components.",          bentoComponent: "media-stack",          items: [
+            { imageSrc: "http://img.b2bpic.net/free-photo/top-view-measuring-tools-still-life_23-2150440961.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/3d-render-particle-design-with-motion-blur-effect_1048-12685.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/office-supplies-white_171337-13092.jpg" },
+          ]
         },
         {
-          title: "AI Integration",
-          description: "Automate processes with sophisticated neural networks.",
-          bentoComponent: "media-stack",
-          items: [
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/abstract-techno-background_1048-8572.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/out-focus-bokeh-city_1353-311.jpg",
-            },
-            {
-              imageSrc: "http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893457.jpg",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=1",
-          imageAlt: "software dashboard analytics UI",
+          title: "AI Integration",          description: "Automate processes with sophisticated neural networks.",          bentoComponent: "media-stack",          items: [
+            { imageSrc: "http://img.b2bpic.net/free-photo/abstract-techno-background_1048-8572.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/out-focus-bokeh-city_1353-311.jpg" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893457.jpg" },
+          ]
         },
       ]}
       title="Integrated Tech Ecosystems"
@@ -143,25 +93,14 @@ export default function LandingPage() {
 
   <div id="metrics" data-section="metrics">
       <MetricCardTwo
+      animationType="slide-up"
       textboxLayout="default"
       gridVariant="bento-grid"
       useInvertedBackground={true}
       metrics={[
-        {
-          id: "1",
-          value: "150+",
-          description: "Successful Projects Delivered",
-        },
-        {
-          id: "2",
-          value: "98%",
-          description: "Client Satisfaction Rate",
-        },
-        {
-          id: "3",
-          value: "25",
-          description: "Countries Served Globally",
-        },
+        { id: "1", value: "150+", description: "Successful Projects Delivered" },
+        { id: "2", value: "98%", description: "Client Satisfaction Rate" },
+        { id: "3", value: "25", description: "Countries Served Globally" },
       ]}
       title="Proven Impact"
       description="Driving tangible results for our global partners."
@@ -172,15 +111,7 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={false}
-      names={[
-        "TechCorp",
-        "InnovateLab",
-        "GrowthCo",
-        "StartupXYZ",
-        "GlobalEng",
-        "SkySystems",
-        "QuantumNodes",
-      ]}
+      names={["TechCorp", "InnovateLab", "GrowthCo", "StartupXYZ", "GlobalEng", "SkySystems", "QuantumNodes"]}
       title="Trusted by Leaders"
       description="Collaborating with industry giants to shape tomorrow."
     />
@@ -192,46 +123,11 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={true}
       testimonials={[
-        {
-          id: "1",
-          name: "Sarah Johnson",
-          handle: "@sarahj",
-          testimonial: "Exceptional precision and innovation in every project.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg?_wi=2",
-        },
-        {
-          id: "2",
-          name: "Michael Chen",
-          handle: "@mchen",
-          testimonial: "Their engineering prowess is truly unmatched globally.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-businesswoman-with-laptop-street_23-2147787705.jpg",
-        },
-        {
-          id: "3",
-          name: "Emily Rodriguez",
-          handle: "@emilyrod",
-          testimonial: "UP Tech transformed our complex systems efficiently.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-man-library_23-2149204750.jpg",
-        },
-        {
-          id: "4",
-          name: "David Kim",
-          handle: "@dkim",
-          testimonial: "Reliable partner for high-scale tech projects.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/architect-smiling-while-posing-office_23-2148242943.jpg",
-        },
-        {
-          id: "5",
-          name: "Alex Smith",
-          handle: "@asmith",
-          testimonial: "Professional, technical, and always on time.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-mechanic-standing-repair-shop_1170-1349.jpg",
-        },
+        { id: "1", name: "Sarah Johnson", handle: "@sarahj", testimonial: "Exceptional precision and innovation in every project.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/technician-making-sure-high-tech-facility-data-center-is-appropriately-equipped_482257-94430.jpg" },
+        { id: "2", name: "Michael Chen", handle: "@mchen", testimonial: "Their engineering prowess is truly unmatched globally.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-businesswoman-with-laptop-street_23-2147787705.jpg" },
+        { id: "3", name: "Emily Rodriguez", handle: "@emilyrod", testimonial: "UP Tech transformed our complex systems efficiently.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/close-up-smiley-man-library_23-2149204750.jpg" },
+        { id: "4", name: "David Kim", handle: "@dkim", testimonial: "Reliable partner for high-scale tech projects.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/architect-smiling-while-posing-office_23-2148242943.jpg" },
+        { id: "5", name: "Alex Smith", handle: "@asmith", testimonial: "Professional, technical, and always on time.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/smiling-mechanic-standing-repair-shop_1170-1349.jpg" },
       ]}
       showRating={true}
       title="Partners Speak Out"
@@ -243,21 +139,9 @@ export default function LandingPage() {
       <FaqSplitText
       useInvertedBackground={false}
       faqs={[
-        {
-          id: "1",
-          title: "How do you handle project scoping?",
-          content: "We follow a discovery-driven approach involving stakeholder interviews.",
-        },
-        {
-          id: "2",
-          title: "Do you offer post-launch support?",
-          content: "Yes, we provide 24/7 technical assistance and maintenance.",
-        },
-        {
-          id: "3",
-          title: "Are your solutions scalable?",
-          content: "All our designs are built with modularity and scalability in mind.",
-        },
+        { id: "1", title: "How do you handle project scoping?", content: "We follow a discovery-driven approach involving stakeholder interviews." },
+        { id: "2", title: "Do you offer post-launch support?", content: "Yes, we provide 24/7 technical assistance and maintenance." },
+        { id: "3", title: "Are your solutions scalable?", content: "All our designs are built with modularity and scalability in mind." },
       ]}
       sideTitle="Common Questions"
       sideDescription="Clear answers to your technical and operational queries."
@@ -268,9 +152,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactSplit
       useInvertedBackground={true}
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "plain" }}
       tag="Let's Connect"
       title="Start Your Engineering Journey"
       description="Ready to transform your industrial processes? Our experts are here to assist."
@@ -283,32 +165,8 @@ export default function LandingPage() {
       <FooterBaseReveal
       logoText="UP Tech"
       columns={[
-        {
-          title: "Company",
-          items: [
-            {
-              label: "About Us",
-              href: "#about",
-            },
-            {
-              label: "Services",
-              href: "#features",
-            },
-          ],
-        },
-        {
-          title: "Legal",
-          items: [
-            {
-              label: "Privacy Policy",
-              href: "#",
-            },
-            {
-              label: "Terms of Use",
-              href: "#",
-            },
-          ],
-        },
+        { title: "Company", items: [{ label: "About Us", href: "#about" }, { label: "Services", href: "#features" }] },
+        { title: "Legal", items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Use", href: "#" }] },
       ]}
     />
   </div>
